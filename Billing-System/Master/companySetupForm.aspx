@@ -89,13 +89,11 @@
                                 <label class="whitespace-nowrap">Invoice No Prefix</label>
                                 <asp:TextBox ID="txtInvoiceNoPrefix" runat="server" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
                             </div>
-
                         </div>
                     </div>
 
 
                     <!--below  btn -->
-
 
                     <div class="col-span-12 flex gap-3 mt-3 justify-end items-end w-full pb-4">
 
