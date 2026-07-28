@@ -124,6 +124,9 @@
     <Content Include="Master\clientMasterForm.aspx" />
     <Content Include="Master\companySetupForm.aspx" />
     <Content Include="Master\serviceMasterForm.aspx" />
+    <Content Include="Report\dueOrOutstandingReport.aspx" />
+    <Content Include="Report\invoiceList.aspx" />
+    <Content Include="Report\paymentHistory.aspx" />
     <Content Include="Scripts\bootstrap.bundle.js" />
     <Content Include="Scripts\bootstrap.bundle.min.js" />
     <Content Include="Scripts\bootstrap.esm.js" />
@@ -236,6 +239,27 @@
       <DependentUpon>serviceMasterForm.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Report\dueOrOutstandingReport.aspx.cs">
+      <DependentUpon>dueOrOutstandingReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\dueOrOutstandingReport.aspx.designer.cs">
+      <DependentUpon>dueOrOutstandingReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\invoiceList.aspx.cs">
+      <DependentUpon>invoiceList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\invoiceList.aspx.designer.cs">
+      <DependentUpon>invoiceList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\paymentHistory.aspx.cs">
+      <DependentUpon>paymentHistory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\paymentHistory.aspx.designer.cs">
+      <DependentUpon>paymentHistory.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Site.Master.cs">
       <DependentUpon>Site.Master</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>

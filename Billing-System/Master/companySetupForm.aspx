@@ -16,7 +16,7 @@
         <div class="max-w-[1320px] w-full m-auto rounded-lg border">
 
             <div class="bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 text-white rounded-t-lg px-4 py-2">
-                <p class="text-2xl mb-1 text-center font-medium">Company Setup Form</p>
+                <p class="text-xl mb-1 text-center font-medium">Company Setup Form</p>
             </div>
 
             <div class="bg-gradient-to-br from-slate-100 via-white to-blue-100 shadow-xl rounded-b-lg px-4 py-4 pt-6">
