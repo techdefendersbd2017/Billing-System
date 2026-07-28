@@ -31,18 +31,18 @@
                             <div class="flex flex-col gap-y-2 h-full col-span-10 w-full">
 
                                 <div class="flex flex-col gap-0.5 w-full">
-                                    <label class="whitespace-nowrap">Company Name</label>
+                                    <label class="whitespace-nowrap text-sm font-medium">Company Name*</label>
                                     <asp:TextBox ID="txtPlanBoardName" runat="server" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
                                 </div>
                                 <div class="flex flex-col gap-0.5 w-full">
-                                    <label class="whitespace-nowrap">Address</label>
+                                    <label class="whitespace-nowrap text-sm font-medium">Address*</label>
                                     <asp:TextBox ID="txtAddress" runat="server" TextMode="MultiLine" Rows="3" CssClass="w-full border rounded outline-none border-gray-400 px-2 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
                                 </div>
 
                             </div>
 
                             <%-- for logo --%>
-                            <div class="flex flex-col gap-y-1.5 items-center col-span-2 mt-2">
+                            <div class="flex flex-col gap-y-1.5 items-center col-span-2 mt-1">
                                 <div class="w-32 h-32  border border-gray-400  rounded-full overflow-hidden">
                                     <asp:Image ID="Image1" runat="server" CssClass="object-cover w-full h-full" />
                                 </div>
@@ -52,7 +52,7 @@
                                     CssClass="hidden" />
 
                                 <label for="imgLogo"
-                                    class="rounded bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 text-white px-4 py-1 cursor-pointer hover:bg-blue-700 w-full text-center w-full">
+                                    class="rounded bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 text-white px-4 py-1 cursor-pointer hover:bg-blue-700 w-full text-center w-full text-sm font-medium">
                                     Upload Logo
                                 </label>
 
@@ -60,32 +60,32 @@
                         </div>
                     </div>
 
-                    <div class="col-span-12">
+                    <div class="col-span-12 mt-1">
                         <div class="grid grid-cols-2 gap-x-3 gap-y-2">
 
                             <div class="flex flex-col gap-0.5 w-full">
-                                <label class="whitespace-nowrap">Phone No</label>
+                                <label class="whitespace-nowrap text-sm font-medium">Phone No*</label>
                                 <asp:TextBox ID="txtPhoneNo" runat="server" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
                             </div>
                             <div class="flex flex-col gap-0.5 w-full">
-                                <label class="whitespace-nowrap">Email</label>
+                                <label class="whitespace-nowrap text-sm font-medium">Email*</label>
                                 <asp:TextBox ID="txtEmail" runat="server" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
                             </div>
 
                             <div class="flex flex-col gap-0.5 w-full">
-                                <label class="whitespace-nowrap">Website</label>
+                                <label class="whitespace-nowrap text-sm font-medium">Website*</label>
                                 <asp:TextBox ID="txtWebsite" runat="server" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
                             </div>
                             <div class="flex flex-col gap-0.5 w-full">
-                                <label class="whitespace-nowrap">BIN/TIN No</label>
+                                <label class="whitespace-nowrap text-sm font-medium">BIN/TIN No*</label>
                                 <asp:TextBox ID="txtBinNo" runat="server" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
                             </div>
                             <div class="flex flex-col gap-0.5 w-full">
-                                <label class="whitespace-nowrap">Default Currency</label>
+                                <label class="whitespace-nowrap text-sm font-medium">Default Currency*</label>
                                 <asp:TextBox ID="txtDefaultCurrency" runat="server" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
                             </div>
                             <div class="flex flex-col gap-0.5 w-full">
-                                <label class="whitespace-nowrap">Invoice No Prefix</label>
+                                <label class="whitespace-nowrap text-sm font-medium">Invoice No Prefix*</label>
                                 <asp:TextBox ID="txtInvoiceNoPrefix" runat="server" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
                             </div>
                         </div>
@@ -96,12 +96,12 @@
 
                     <div class="col-span-12 flex gap-3 mt-3 justify-end items-end w-full pb-4">
 
-                        <asp:Button ID="btnSave" runat="server" Text="Save" CssClass="rounded bg-[#16A34A] hover:bg-[#15803D] text-white px-4 py-1 shadow-sm cursor-pointer transition delay-150 duration-300 ease-in-out" />
+                        <asp:Button ID="btnSave" runat="server" Text="Save" CssClass="rounded bg-[#16A34A] hover:bg-[#15803D] text-white px-4 py-1 shadow-sm cursor-pointer transition delay-150 duration-300 ease-in-out text-sm font-medium" />
 
 
-                        <asp:Button ID="btnUpdate" runat="server" Text="Update" CssClass="rounded bg-[#2563EB] hover:bg-[#1D4ED8] text-white px-4 py-1 shadow-sm cursor-pointer transition delay-150 duration-300 ease-in-out" />
+                        <asp:Button ID="btnUpdate" runat="server" Text="Update" CssClass="rounded bg-[#2563EB] hover:bg-[#1D4ED8] text-white px-4 py-1 shadow-sm cursor-pointer transition delay-150 duration-300 ease-in-out text-sm font-medium" />
 
-                        <asp:Button ID="btnClear" runat="server" Text="Clear" CssClass="rounded bg-[#F43F5E] hover:bg-[#E11D48] text-white px-4 py-1 shadow-sm cursor-pointer transition delay-150 duration-300 ease-in-out" />
+                        <asp:Button ID="btnClear" runat="server" Text="Clear" CssClass="rounded bg-[#F43F5E] hover:bg-[#E11D48] text-white px-4 py-1 shadow-sm cursor-pointer transition delay-150 duration-300 ease-in-out text-sm font-medium" />
                     </div>
 
                 </div>
