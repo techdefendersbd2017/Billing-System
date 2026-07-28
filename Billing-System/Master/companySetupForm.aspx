@@ -69,7 +69,7 @@
                             </div>
                             <div class="flex flex-col gap-0.5 w-full">
                                 <label class="whitespace-nowrap text-sm font-medium">Email*</label>
-                                <asp:TextBox ID="txtEmail" runat="server" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
+                                <asp:TextBox ID="txtEmail" runat="server" TextMode="Email" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
                             </div>
 
                             <div class="flex flex-col gap-0.5 w-full">

@@ -45,7 +45,7 @@
                     </div>
                     <div class="flex flex-col gap-0.5 w-full col-span-12">
                         <label class="whitespace-nowrap font-medium text-sm">Last Payment Date*</label>
-                        <asp:TextBox ID="txtLastPaymentDate" runat="server" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
+                        <asp:TextBox ID="txtLastPaymentDate" runat="server" TextMode="Date" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
                     </div>
 
 

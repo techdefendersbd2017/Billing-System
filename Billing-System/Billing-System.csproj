@@ -121,6 +121,7 @@
     <Content Include="Default.aspx" />
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
+    <Content Include="LogIn\LogIn.aspx" />
     <Content Include="Master\clientMasterForm.aspx" />
     <Content Include="Master\companySetupForm.aspx" />
     <Content Include="Master\serviceMasterForm.aspx" />
@@ -216,6 +217,13 @@
     </Compile>
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="LogIn\LogIn.aspx.cs">
+      <DependentUpon>LogIn.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LogIn\LogIn.aspx.designer.cs">
+      <DependentUpon>LogIn.aspx</DependentUpon>
     </Compile>
     <Compile Include="Master\clientMasterForm.aspx.cs">
       <DependentUpon>clientMasterForm.aspx</DependentUpon>

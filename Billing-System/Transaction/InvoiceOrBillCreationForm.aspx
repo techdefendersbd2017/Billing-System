@@ -37,7 +37,7 @@
                     </div>
                     <div class="flex flex-col gap-0.5 w-full col-span-6">
                         <label class="whitespace-nowrap text-sm font-medium">Invoice Date*</label>
-                        <asp:TextBox ID="txtInvoiceDate" runat="server" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
+                        <asp:TextBox ID="txtInvoiceDate" runat="server" TextMode="Date" CssClass="w-full border rounded outline-none border-gray-400 px-2 h-10 focus:border-blue-500 shadow-sm transition delay-150 duration-150 ease-in-out"></asp:TextBox>
                     </div>
                     <div class="flex flex-col gap-0.5 w-full col-span-6">
                         <label class="whitespace-nowrap text-sm font-medium">Customer Name*</label>
